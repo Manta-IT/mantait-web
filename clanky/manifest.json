@@ -1,5 +1,21 @@
 [
   {
+    "slug": "dochazka-nejsou-jen-odpracovane-hodiny-kdy-ma-planovat-smeny",
+    "title": "Docházka: kdy má plánovat směny, ne jen počítat hodiny",
+    "description": "Lidé píchají, mzdy sedí, a přesto se směny skládají v tabulce. Kdy firma docházku přerostla a co porovnat u nabídek, než systém vyměníte.",
+    "date_published": "2026-11-25",
+    "date_modified": "2026-12-01",
+    "highlight": false,
+    "cta_href": "/reseni-vyber-systemu",
+    "sluzby": [
+      "reseni-vyber-systemu",
+      "reseni-propojeni"
+    ],
+    "og_image": null,
+    "tema": "Automatizace",
+    "obrazek": "clanek-dochazka-nejsou-jen-odpracovane-hodiny-kdy-ma-planovat-smeny.svg"
+  },
+  {
     "slug": "plan-na-utok-mate-na-papire-zkusili-jste-ho-za-hodinu-u",
     "title": "Plán na útok máte na papíře. Zkusili jste ho u stolu?",
     "description": "Plán reakce na incident bez zkoušky je jen papír. NÚKIB spustil bezplatný kurz, jak si cvičení u stolu připravit uvnitř firmy.",

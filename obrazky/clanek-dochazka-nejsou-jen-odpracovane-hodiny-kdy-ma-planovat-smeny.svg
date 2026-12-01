@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" role="img" aria-label="Tři vrstvy docházky vedle sebe, plán, skutečnost a schválení, vedou společnou cestou do mezd a nad nimi je místo rozhodnutí" fill="none">
+<title>Tři vrstvy docházky vedle sebe, plán, skutečnost a schválení, vedou společnou cestou do mezd a nad nimi je místo rozhodnutí</title>
+  <circle cx="112" cy="34" r="16" fill="#FBFBF9" stroke="#0B6E4F" stroke-width="1.8"/>
+  <path d="M112 50v16" stroke="#0B6E4F" stroke-width="1.8" stroke-linecap="round" opacity="1"/>
+  <path d="M44 66h136" stroke="#0B6E4F" stroke-width="1.8" stroke-linecap="round" opacity="1"/>
+  <path d="M44 66v24" stroke="#0B6E4F" stroke-width="1.8" stroke-linecap="round" opacity="1"/>
+  <path d="M112 66v24" stroke="#0B6E4F" stroke-width="1.8" stroke-linecap="round" opacity="1"/>
+  <path d="M180 66v24" stroke="#0B6E4F" stroke-width="1.8" stroke-linecap="round" opacity="1"/>
+  <rect x="16" y="90" width="56" height="44" rx="4" fill="#E7EAE6" stroke="#C3CAC4" stroke-width="1.5" opacity="1"/>
+  <path d="M24 102h34" stroke="#C3CAC4" stroke-width="2.5" stroke-linecap="round" opacity="1"/>
+  <path d="M24 111h24" stroke="#C3CAC4" stroke-width="2.5" stroke-linecap="round" opacity="1"/>
+  <path d="M24 120h30" stroke="#C3CAC4" stroke-width="2.5" stroke-linecap="round" opacity="1"/>
+  <rect x="84" y="90" width="56" height="44" rx="4" fill="#E7EAE6" stroke="#C3CAC4" stroke-width="1.5" opacity="1"/>
+  <path d="M92 102h30" stroke="#9AA29E" stroke-width="2.5" stroke-linecap="round" opacity="1"/>
+  <path d="M92 111h36" stroke="#9AA29E" stroke-width="2.5" stroke-linecap="round" opacity="1"/>
+  <path d="M92 120h20" stroke="#9AA29E" stroke-width="2.5" stroke-linecap="round" opacity="1"/>
+  <rect x="152" y="90" width="56" height="44" rx="4" fill="#FBFBF9" stroke="#0B6E4F" stroke-width="1.8" opacity="1"/>
+  <path d="M160 102h34" stroke="#CFE3D9" stroke-width="2.5" stroke-linecap="round" opacity="1"/>
+  <path d="M160 111h30" stroke="#CFE3D9" stroke-width="2.5" stroke-linecap="round" opacity="1"/>
+  <path d="M160 120h24" stroke="#CFE3D9" stroke-width="2.5" stroke-linecap="round" opacity="1"/>
+  <path d="M44 134v28" stroke="#0B6E4F" stroke-width="1.8" stroke-linecap="round" opacity="1"/>
+  <path d="M112 134v28" stroke="#0B6E4F" stroke-width="1.8" stroke-linecap="round" opacity="1"/>
+  <path d="M180 134v28" stroke="#0B6E4F" stroke-width="1.8" stroke-linecap="round" opacity="1"/>
+  <path d="M44 162h234v-28" stroke="#0B6E4F" stroke-width="1.8" stroke-linecap="round" opacity="1"/>
+  <rect x="250" y="90" width="56" height="44" rx="4" fill="#CFE3D9" stroke="#0B6E4F" stroke-width="1.8" opacity="1"/>
+  <path d="M258 102h34" stroke="#0B6E4F" stroke-width="2.5" stroke-linecap="round" opacity="1"/>
+  <path d="M258 111h24" stroke="#0B6E4F" stroke-width="2.5" stroke-linecap="round" opacity="1"/>
+  <path d="M258 120h30" stroke="#0B6E4F" stroke-width="2.5" stroke-linecap="round" opacity="1"/>
+</svg>

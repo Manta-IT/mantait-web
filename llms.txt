@@ -137,6 +137,7 @@ Cílovka: majitelé a jednatelé firem do 250 zaměstnanců v ČR, kteří mají
 - [ERP dodavatel slibuje AI bez migrace? Šest otázek](https://mantait.cz/clanky/dodavatel-erp-slibuje-ai-bez-migrace-na-co-se-ho-zeptat): Dodavatel tvrdí, že AI poběží ve vašem stávajícím systému bez migrace. Šest otázek, které si nechte potvrdit písemně dřív, než zaplatíte.
 - [Pozvánka na schůzku v Teams může ukrást firemní účet](https://mantait.cz/clanky/pozvanka-na-schuzku-v-teams-muze-ukrast-firemni-ucet): Falešná pozvánka na schůzku vypadá jako běžná pracovní zpráva a vede na přihlašovací stránku. Co si majitel firmy má nechat potvrdit od správce.
 - [Plán na útok máte na papíře. Zkusili jste ho u stolu?](https://mantait.cz/clanky/plan-na-utok-mate-na-papire-zkusili-jste-ho-za-hodinu-u): Plán reakce na incident bez zkoušky je jen papír. NÚKIB spustil bezplatný kurz, jak si cvičení u stolu připravit uvnitř firmy.
+- [Docházka: kdy má plánovat směny, ne jen počítat hodiny](https://mantait.cz/clanky/dochazka-nejsou-jen-odpracovane-hodiny-kdy-ma-planovat-smeny): Lidé píchají, mzdy sedí, a přesto se směny skládají v tabulce. Kdy firma docházku přerostla a co porovnat u nabídek, než systém vyměníte.
 
 ## Co Manta IT není
 
