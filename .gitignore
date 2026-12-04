@@ -22,3 +22,8 @@ brand-lab.html
 # Pracovni soubory linky clanku (nahledy ilustraci pred publikaci)
 _ilu.svg
 _ilu-nahled.html
+
+# Python cache skriptu a testu (T1204-42) -- do repa webu nepatri
+__pycache__/
+*.pyc
+.pytest_cache/
