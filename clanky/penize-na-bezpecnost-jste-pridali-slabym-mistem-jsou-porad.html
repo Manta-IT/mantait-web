@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Peníze na bezpečnost jste přidali, slabinou jsou lidé - Manta IT</title>
+<meta name="description" content="Rozpočty na kyberbezpečnost rostou, firmy ale vidí slabinu v lidech. Kdo v malé firmě bez IT oddělení hlídá, jestli lidé poznají podvodný e-mail?">
+<link rel="preload" href="/pisma/outfit.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/pisma/manrope.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/pisma.css?v=b885abf">
+<link rel="stylesheet" href="/sluzba.css?v=09db6ae">
+  <link rel="stylesheet" href="/mobil.css?v=64b4033">
+  <link rel="canonical" href="https://mantait.cz/clanky/penize-na-bezpecnost-jste-pridali-slabym-mistem-jsou-porad">
+  <meta property="og:title" content="Peníze na bezpečnost jste přidali, slabinou jsou lidé">
+  <meta property="og:description" content="Rozpočty na kyberbezpečnost rostou, firmy ale vidí slabinu v lidech. Kdo v malé firmě bez IT oddělení hlídá, jestli lidé poznají podvodný e-mail?">
+  <meta property="og:type" content="article">
+  <meta property="og:locale" content="cs_CZ">
+  <meta property="og:url" content="https://mantait.cz/clanky/penize-na-bezpecnost-jste-pridali-slabym-mistem-jsou-porad">
+  <meta property="og:site_name" content="Manta IT">
+  <meta property="og:image" content="https://mantait.cz/og-image.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="manifest" href="/site.webmanifest">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Peníze na bezpečnost jste přidali, slabinou jsou lidé",
+    "description": "Rozpočty na kyberbezpečnost rostou, firmy ale vidí slabinu v lidech. Kdo v malé firmě bez IT oddělení hlídá, jestli lidé poznají podvodný e-mail?",
+    "inLanguage": "cs",
+    "datePublished": "2026-12-03",
+    "dateModified": "2026-12-03",
+    "author": {"@type": "Person", "name": "Petr Kokoška", "url": "https://mantait.cz/o-mne"},
+    "publisher": {"@type": "Organization", "name": "Manta IT", "url": "https://mantait.cz/"},
+    "mainEntityOfPage": {"@type": "WebPage", "@id": "https://mantait.cz/clanky/penize-na-bezpecnost-jste-pridali-slabym-mistem-jsou-porad"},
+    "image": "https://mantait.cz/og-image.png",
+    "about": ["povědomí zaměstnanců o bezpečnosti", "pravidelný přehled pro majitele firmy"]
+  }
+  </script>
+  <script async src="https://www.googletagmanager.com/gtag/js?id=AW-18329667650"></script>
+  <script src="/gtag.js?v=68ac48f" defer></script>
+  <!-- Cloudflare Web Analytics (cookieless) -->
+  <script defer src="https://static.cloudflareinsights.com/beacon.min.js"
+    data-cf-beacon='{"token": "00ed8e6d70ee40719f3192866fc93c01"}'></script>
+  <style>
+  /* =====================================================================
+     Clanek -- treti uroven webu, od 8. 9. 2026 v design systemu sluzba.css.
+     Telo dodava scripts/clanek_kontrola.py (render) a pouziva tridy
+     lp-section, label, hero-*, lp-price, btn, lp-list, lp-facts, lp-table,
+     lp-faq, form-note, clanek-obraz. Tady je jejich podoba v nove palete;
+     style.css (mustek) se uz nenacita.
+     ===================================================================== */
+  .skip-link{position:absolute;left:-9999px;top:8px;z-index:50;background:var(--inkoust);color:var(--papir);
+    padding:10px 16px;border-radius:var(--r)}
+  .skip-link:focus{left:8px}
+
+  main.clanek{max-width:860px;margin:0 auto;padding:0 var(--okraj)}
+  .clanek section{padding:0}
+  .clanek h1 em,.clanek h2 em{font-style:normal;color:var(--akcent);font-weight:600}
+  .clanek h2{font-size:clamp(26px,2.8vw,36px);margin-bottom:16px;max-width:26ch}
+  .clanek h3{margin:22px 0 8px}
+  .clanek p+p,.clanek p+ul,.clanek ul+p,.clanek p+h3{margin-top:16px}
+  .clanek .lp-section>p{max-width:68ch}
+  .clanek .lp-section a:not(.btn){color:var(--akcent);text-decoration:underline;
+    text-decoration-thickness:1px;text-underline-offset:3px}
+  .clanek b{font-weight:600}
+
+  /* Hlava: nad ni je pevna lista 72 px. sluzba.css ma .hero jako mrizku
+     pro stranku sluzby, tady je to jeden sloupec. */
+  .clanek .hero{display:block;grid-template-columns:none;max-width:none;margin:0;
+    padding:124px 0 0}
+  .clanek .hero-eyebrow,.clanek .label{display:inline-block;font-family:var(--mono);font-size:12px;
+    letter-spacing:.14em;text-transform:uppercase;color:var(--tlum);margin-bottom:18px}
+  .clanek .hero-eyebrow{color:var(--akcent)}
+  .clanek h1{font-size:clamp(34px,4.6vw,58px);max-width:20ch}
+  .clanek .hero-lead{margin-top:20px;font-size:clamp(17px,1.3vw,19px);color:var(--tlum);max-width:60ch}
+  .clanek .form-note{font-family:var(--mono);font-size:12.5px;letter-spacing:.04em;color:var(--tlum)}
+  .clanek .clanek-obraz{display:block;width:min(100%,420px);height:auto;margin-top:32px}
+
+  .clanek .lp-section{padding:clamp(36px,4.5vw,56px) 0 0}
+
+  .clanek .lp-list{list-style:none;margin-top:10px;max-width:68ch}
+  .clanek .lp-list li{position:relative;padding:10px 0 10px 26px;border-bottom:1px solid var(--linka)}
+  .clanek .lp-list li::before{content:'';position:absolute;left:2px;top:19px;width:8px;height:8px;
+    border-radius:2px;background:var(--akcent)}
+
+  .clanek .lp-facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px;margin-top:22px}
+  .clanek .lp-fact{background:var(--papir-tmav);border:1px solid var(--linka);border-radius:var(--r-s);padding:18px 20px}
+  .clanek .lp-fact b{display:block;font-family:var(--display);font-weight:500;font-size:26px;
+    letter-spacing:-.03em;color:var(--akcent);line-height:1.2}
+  .clanek .lp-fact span{font-size:13.5px;color:var(--tlum)}
+
+  .clanek .lp-table-wrap{overflow-x:auto;margin-top:18px}
+  .clanek .lp-table{width:100%;border-collapse:collapse;font-size:15px}
+  .clanek .lp-table th{text-align:left;padding:12px 14px;font-family:var(--mono);font-weight:500;font-size:12px;
+    letter-spacing:.08em;text-transform:uppercase;color:var(--tlum);border-bottom:1px solid var(--inkoust);white-space:nowrap}
+  .clanek .lp-table td{padding:12px 14px;border-bottom:1px solid var(--linka);vertical-align:top}
+
+  /* FAQ: details a summary stylovane v sluzba.css (bez .znak-plus), znamenko tady. */
+  .clanek .lp-faq{margin-top:10px}
+  .clanek .lp-faq summary::after{content:'+';font-family:var(--display);font-size:24px;line-height:1;color:var(--akcent);
+    transition:transform .28s var(--krivka)}
+  .clanek .lp-faq details[open] summary::after{transform:rotate(45deg)}
+  .clanek .lp-faq p{padding:0 0 22px;color:var(--tlum);max-width:66ch}
+
+  .clanek .btn{background:var(--inkoust);color:var(--papir)}
+  .clanek .lp-price{background:var(--inkoust);color:var(--papir);border-radius:var(--r-l);
+    padding:clamp(24px,3vw,34px) clamp(22px,3vw,36px);margin-top:26px}
+  .clanek .lp-price p{color:color-mix(in srgb,var(--papir) 72%,transparent);max-width:none}
+  .clanek .lp-price b{color:var(--papir);font-family:var(--display);font-weight:400;
+    font-size:clamp(20px,2vw,26px);letter-spacing:-.02em;line-height:1.3}
+  .clanek .lp-price .btn{background:var(--papir);color:var(--inkoust)}
+  .clanek .lp-price .big{font-family:var(--display);font-size:42px;letter-spacing:-.03em;color:var(--papir);line-height:1.1}
+
+  /* Souvisejici sluzby: sklada render z meta.sluzby a web/sluzby.json (E9). */
+  .lp-souvisejici{margin:56px 0 72px}
+  .lp-souvisejici-label{display:block;font-family:var(--mono);font-size:12px;letter-spacing:.14em;
+    text-transform:uppercase;color:var(--tlum);margin-bottom:14px}
+  .lp-souvisejici ul{list-style:none;margin:0;padding:0;border-top:1px solid var(--linka)}
+  .lp-souvisejici li{border-bottom:1px solid var(--linka)}
+  .lp-souvisejici a{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 18px;padding:16px 0;
+    text-decoration:none;color:var(--inkoust)}
+  .lp-souvisejici b{font-family:var(--display);font-weight:500;font-size:19px;letter-spacing:-.02em}
+  .lp-souvisejici span{font-size:15px;color:var(--tlum);grid-column:1}
+  .lp-souvisejici small{font-family:var(--mono);font-size:12.5px;color:var(--akcent);white-space:nowrap;grid-row:1;grid-column:2}
+
+  /* Hlidac vyzev: sklada render u clanku s tema z HLIDAC_TEMATA (T0926-217). */
+  .lp-hlidac{margin:56px 0 0;background:var(--papir-tmav);border:1px solid var(--linka);border-radius:var(--r-s);padding:20px 24px}
+  .lp-hlidac-label{display:block;font-family:var(--mono);font-size:12px;letter-spacing:.14em;
+    text-transform:uppercase;color:var(--tlum);margin-bottom:8px}
+  .lp-hlidac p{margin:0;max-width:66ch}
+  .lp-hlidac a{color:var(--akcent);text-decoration:underline;
+    text-decoration-thickness:1px;text-underline-offset:3px}
+
+  footer{margin-top:0}
+
+  @media (hover:hover) and (pointer:fine){
+    .clanek .btn:hover{background:var(--akcent)}
+    .clanek .lp-price .btn:hover{background:var(--akcent-sv)}
+    .lp-souvisejici a:hover b{text-decoration:underline;text-underline-offset:4px}
+  }
+  @media (max-width:600px){
+    .clanek .hero{padding-top:104px}
+    .lp-souvisejici a{grid-template-columns:1fr}
+    .lp-souvisejici small{grid-row:auto;grid-column:1}
+  }
+  </style>
+</head>
+<body>
+<a href="#obsah" class="skip-link">Přeskočit na obsah</a>
+
+<nav>
+  <a href="/" class="znacka"><span class="znak"></span>Manta IT</a>
+  <div class="menu">
+    <a href="/#cinnost">Co dělám</a>
+    <a href="/#obory">S čím pomůžu</a>
+    <a href="/#cenik">Kolik to stojí</a>
+    <a href="/o-mne">Kdo jsem</a>
+    <a href="/clanky/" aria-current="page">Články</a>
+  </div>
+  <a href="/#napiste" class="nav-cta">Napište mi</a>
+</nav>
+
+<main id="obsah" class="clanek">
+
+<!-- TELO: sklada scripts/clanek_kontrola.py (render) z workspace/_clanky/<slug>/telo.html + meta.json.
+     Rucne psany clanek: hero (eyebrow, h1 s <em>, hero-lead, byline, ilustrace), 2-6 sekci lp-section
+     (label + h2 s <em> + odstavce, kazde cislo s inline zdrojem rel="nofollow"), posledni sekce
+     "Dalsi krok" s .lp-price a JEDNIM tlacitkem .btn. Pravidla: specs/clanky-linka/PRAVIDLA.md -->
+<section class="hero">
+  <span class="hero-eyebrow">Bezpečnost</span>
+  <h1>Peníze na bezpečnost jste přidali. Slabinou jsou pořád <em>lidé.</em></h1>
+  <p class="hero-lead">Povědomí zaměstnanců o bezpečnosti je schopnost lidí poznat podvodný e-mail nebo podezřelou žádost dřív, než na ně kliknou. Většina českých firem na techniku letos přidala, a přesto právě tohle povědomí samy označují za své nejslabší místo. V malé firmě bez IT oddělení ho navíc nikdo nevlastní, a tak ho nikdo neměří.</p>
+  <p class="form-note" style="margin-top: 18px;">Petr Kokoška, Manta IT &middot; publikováno 3. prosince 2026</p>
+  <img class="clanek-obraz" src="/obrazky/clanek-penize-na-bezpecnost-jste-pridali-slabym-mistem-jsou-porad.svg" alt="Podvodný e-mail projde třemi lidmi, dva ho zastaví a nahlásí, jeden ho nechá projít, a hlášení putuje k majiteli" width="320" height="200">
+</section>
+
+<section class="lp-section">
+  <span class="label">Průzkum</span>
+  <h2>Peníze firmám nechybí, <em>chybí jim lidé.</em></h2>
+  <p>Podle <a href="https://www.systemonline.cz/zpravy/nejvetsi-problem-pri-zajisteni-kyberbezpecnosti-firmy-nevidi-v-penezich-ale-v-lidech-z.htm" rel="nofollow">redakce SystemOnLine, 1. 12. 2026</a>, která popisuje výzkum společnosti Fortinet, se za poslední rok zvýšil rozpočet na kybernetickou bezpečnost u 56 % českých firem. Svůj rozpočet považuje za dostačující 83 % firem. Největší slabinu přitom vidí jinde: nedostatečné povědomí zaměstnanců uvádí 55 % firem, nedostatek peněz jen 6 %.</p>
+  <p>Regionální ředitel Fortinetu Ondřej Šťáhlavský to ve zprávě říká takto: "Je důležité, aby organizace více investovaly i do lidí a do povědomí zaměstnanců, protože právě to české firmy i instituce nejčastěji označují za svou největší slabinu." Výzkum udělala agentura IBRS telefonicky u <a href="https://www.systemonline.cz/zpravy/nejvetsi-problem-pri-zajisteni-kyberbezpecnosti-firmy-nevidi-v-penezich-ale-v-lidech-z.htm" rel="nofollow">155 českých firem, SystemOnLine, 1. 12. 2026</a>. Je to menší vzorek, takže berte čísla jako směr, ne jako přesné měření.</p>
+  <p>Menší firmy navíc přidávají opatrněji. Podle <a href="https://www.systemonline.cz/zpravy/nejvetsi-problem-pri-zajisteni-kyberbezpecnosti-firmy-nevidi-v-penezich-ale-v-lidech-z.htm" rel="nofollow">téhož zdroje</a> vzrostl rozpočet u 61 % firem s 50 až 249 zaměstnanci a u 44 % firem s 10 až 49 zaměstnanci. Moje čtení je prosté: čím menší firma, tím víc bezpečnosti stojí na tom, co lidé udělají s jedním e-mailem.</p>
+</section>
+
+<section class="lp-section">
+  <span class="label">Malá firma</span>
+  <h2>Proč se povědomí lidí ztratí <em>právě u vás.</em></h2>
+  <p>Školení si někdo objedná jednou, obvykle po nějaké události nebo po výzvě od odběratele. Lidé ho absolvují, certifikát se založí a tím věc skončí. Nikdo ve firmě nemá povědomí lidí na starost, takže ho nikdo neověřuje a za rok se neví, jestli školení k něčemu bylo.</p>
+  <p>Není to vaše chyba. Kdo nemá IT ředitele, nemá ani nikoho, komu by tahle otázka patřila do popisu práce. Technika se koupí, nainstaluje a funguje. Povědomí lidí se musí udržovat, jinak vyprchá, a to nikomu v kalendáři nepřibyde samo.</p>
+  <p>Proto vidím rozdíl mezi nákupem a vlastnictvím. Nákup je jednorázový krok. Vlastnictví znamená, že jedna konkrétní osoba jednou za čas řekne majiteli, jak na tom firma je.</p>
+</section>
+
+<section class="lp-section">
+  <span class="label">Jak na to</span>
+  <h2>Jak povědomí lidí ověřovat <em>bez velkého projektu.</em></h2>
+  <p>Stačí tři věci, které zvládne malá firma bez speciálního nástroje. Nejdřív určíte jednoho člověka, který to má na starost. Může to být externí vedení IT, správce, nebo vy sami, hlavně ať je to napsané jménem.</p>
+  <ul>
+    <li>Cvičný e-mail: jednou za čas pošlete zaměstnancům neškodný podvodný e-mail, třeba s falešnou fakturou nebo žádostí o změnu hesla.</li>
+    <li>Záznam: zapíšete si, kdo na zprávu kliknul, kdo ji nahlásil a kdo si jí nevšiml.</li>
+    <li>Opakování: po několika kolech porovnáte, jestli se podíl nahlášených zpráv zvyšuje, a lidem, kteří si nevšimli, krátce ukážete, podle čeho se to poznalo.</li>
+  </ul>
+  <p>Cílem není najít viníka, ale vědět, jestli se povědomí lidí zlepšuje, nebo jestli školení zůstalo jen na papíře. Čísla z vašich vlastních cvičení jsou pro vás víc než jakýkoliv průměr z průzkumu.</p>
+</section>
+
+<section class="lp-section">
+  <span class="label">Přehled pro majitele</span>
+  <h2>Proč to patří do pravidelného přehledu, <em>který dostáváte.</em></h2>
+  <p>Majitel firmy dostává od IT obvykle čísla o technice a nákladech. Povědomí lidí v nich chybí, protože ho nikdo nepočítá. Pak se rozhoduje o dalších penězích na bezpečnost bez informace, jestli je slabým místem technika, nebo lidé.</p>
+  <p>U <a href="/reseni-vedeni-it">dlouhodobého vedení IT</a> dostáváte každý měsíc písemný přehled. Řádek o povědomí lidí tam patří stejně jako stav záloh nebo kontrola dodavatelů: několik vět o tom, kdy proběhlo poslední cvičení, jak dopadlo a co se bude dělat dál. Díky tomu je bezpečnost téma, o kterém se rozhoduje u stolu, ne až po incidentu.</p>
+</section>
+
+<section class="lp-section" style="padding-top: 0; padding-bottom: 80px;">
+  <span class="label">Další krok</span>
+  <h2>Co s tím <em>teď.</em></h2>
+  <p>Pokud ve firmě víte, kdo povědomí lidí hlídá, a jednou za čas vám řekne výsledek, tuhle věc řešit nepotřebujete. Pokud odpověď zní "nikdo" nebo "nevím", je to první místo, kde se vyplatí začít.</p>
+  <div class="lp-price">
+    <p><b>Převezmu vedení IT ve vaší firmě včetně toho, aby povědomí lidí mělo jméno, termíny cvičení a řádek v měsíčním přehledu, a zůstanu u toho, dokud to nepoběží.</b></p>
+    <p style="margin-top: 18px;"><a href="/reseni-vedeni-it" class="btn">Ukázat řešení</a></p>
+  </div>
+</section>
+
+
+<aside class="lp-souvisejici" aria-label="Souvisejici sluzby">
+  <span class="lp-souvisejici-label">K tomuhle tématu na webu</span>
+  <ul>
+    <li><a href="/reseni-vedeni-it"><b>Dlouhodobé vedení IT</b><small>od 50 000 Kč měsíčně</small><span>Celá cesta na paušál. Vy se k IT vracíte jen na poradách.</span></a></li>
+  </ul>
+</aside>
+</main>
+
+<footer>
+  <div class="obsah pata">
+    <span>Petr Kokoška, Manta IT</span>
+    <span>Sukova 311, 257 22 Čerčany &middot; IČO: 04158351 &middot; <a href="/soukromi">Osobní údaje</a></span>
+  </div>
+</footer>
+
+<script src="/mobil.js?v=1bc92b7" defer></script>
+<script src="/odkud.js?v=8e800fa" defer></script>
+</body>
+</html>

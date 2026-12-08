@@ -142,6 +142,7 @@ Cílovka: majitelé a jednatelé firem do 250 zaměstnanců v ČR, kteří mají
 - [Digitální pas výrobku: jaká data budete muset mít](https://mantait.cz/clanky/digitalni-pas-vyrobku-data-ktera-budete-muset-mit-ke): Nové evropské nařízení o ekodesignu zavádí digitální pas výrobku. Co to znamená pro výrobce a dodavatele dílů a co si majitel ověří už dnes.
 - [Predikce zásob s AI: kdy funguje a co potřebuje z dat](https://mantait.cz/clanky/predikce-zasob-s-ai-kdy-funguje-a-co-potrebuje-z-vasich-dat): Chcete, aby AI spočítala, co a kdy objednat? Rozhodují dva roky čisté historie a jedno místo pro stav zásob, ne model. Jak si to ověřit.
 - [Platíte za cloud, který nikdo nepoužívá?](https://mantait.cz/clanky/platite-za-cloud-ktery-nikdo-nepouziva-kde-firma-tise): Účty po lidech, kteří odešli, drahý tarif a zapomenutá zkušební služba. Jak jednou za čtvrt roku zjistit, za co firma platí zbytečně.
+- [Peníze na bezpečnost jste přidali, slabinou jsou lidé](https://mantait.cz/clanky/penize-na-bezpecnost-jste-pridali-slabym-mistem-jsou-porad): Rozpočty na kyberbezpečnost rostou, firmy ale vidí slabinu v lidech. Kdo v malé firmě bez IT oddělení hlídá, jestli lidé poznají podvodný e-mail?
 
 ## Co Manta IT není
 
