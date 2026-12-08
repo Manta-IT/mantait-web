@@ -42,7 +42,7 @@
   </url>
   <url>
     <loc>https://mantait.cz/clanky/</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
@@ -618,6 +618,11 @@
   <url>
     <loc>https://mantait.cz/clanky/dochazka-nejsou-jen-odpracovane-hodiny-kdy-ma-planovat-smeny</loc>
     <lastmod>2026-11-25</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://mantait.cz/clanky/schvalujete-zakazky-ve-whatsappu-kde-pak-firma-hleda-kdo-co</loc>
+    <lastmod>2026-12-01</lastmod>
     <priority>0.6</priority>
   </url>
 </urlset>

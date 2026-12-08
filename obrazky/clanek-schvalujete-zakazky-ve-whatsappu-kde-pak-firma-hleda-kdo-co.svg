@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" role="img" aria-label="Rozhodnutí o zakázce putuje z několika soukromých telefonů přes místa rozhodnutí do jednoho firemního záznamu" fill="none">
+<title>Rozhodnutí o zakázce putuje z několika soukromých telefonů přes místa rozhodnutí do jednoho firemního záznamu</title>
+  <rect x="16" y="24" width="36" height="46" rx="6" fill="#E7EAE6" stroke="#C3CAC4" stroke-width="1.5" opacity="1"/>
+  <rect x="21" y="31" width="20" height="9" rx="3" fill="#FBFBF9" stroke="#9AA29E" stroke-width="1.5" opacity="1"/>
+  <rect x="27" y="45" width="20" height="9" rx="3" fill="#FBFBF9" stroke="#9AA29E" stroke-width="1.5" opacity="1"/>
+  <path d="M52 47 h60" stroke="#0B6E4F" stroke-width="1.8" stroke-linecap="round" opacity="1"/>
+  <circle cx="120" cy="47" r="8" fill="#FBFBF9" stroke="#0B6E4F" stroke-width="1.8"/>
+  <rect x="16" y="77" width="36" height="46" rx="6" fill="#E7EAE6" stroke="#C3CAC4" stroke-width="1.5" opacity="1"/>
+  <rect x="21" y="84" width="20" height="9" rx="3" fill="#FBFBF9" stroke="#9AA29E" stroke-width="1.5" opacity="1"/>
+  <rect x="27" y="98" width="20" height="9" rx="3" fill="#FBFBF9" stroke="#9AA29E" stroke-width="1.5" opacity="1"/>
+  <path d="M52 100 h60" stroke="#9AA29E" stroke-width="1.8" stroke-linecap="round" opacity="1"/>
+  <circle cx="120" cy="100" r="8" fill="#FBFBF9" stroke="#9AA29E" stroke-width="1.8"/>
+  <rect x="16" y="130" width="36" height="46" rx="6" fill="#E7EAE6" stroke="#C3CAC4" stroke-width="1.5" opacity="1"/>
+  <rect x="21" y="137" width="20" height="9" rx="3" fill="#FBFBF9" stroke="#9AA29E" stroke-width="1.5" opacity="1"/>
+  <rect x="27" y="151" width="20" height="9" rx="3" fill="#FBFBF9" stroke="#9AA29E" stroke-width="1.5" opacity="1"/>
+  <path d="M52 153 h60" stroke="#0B6E4F" stroke-width="1.8" stroke-linecap="round" opacity="1"/>
+  <circle cx="120" cy="153" r="8" fill="#FBFBF9" stroke="#0B6E4F" stroke-width="1.8"/>
+  <path d="M128 47H180Q196 47 196 63V84Q196 100 212 100" stroke="#0B6E4F" stroke-width="1.8" stroke-linecap="round" opacity="1"/>
+  <path d="M128 153H180Q196 153 196 137V116Q196 100 212 100" stroke="#0B6E4F" stroke-width="1.8" stroke-linecap="round" opacity="1"/>
+  <path d="M128 100H236" stroke="#9AA29E" stroke-width="1.8" stroke-linecap="round" stroke-dasharray="4 5" opacity="1"/>
+  <path d="M212 100H236" stroke="#0B6E4F" stroke-width="1.8" stroke-linecap="round" opacity="1"/>
+  <path d="M229 94l7 6-7 6" stroke="#0B6E4F" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="240" y="56" width="64" height="88" rx="5" fill="#FBFBF9" stroke="#0B6E4F" stroke-width="1.8" opacity="1"/>
+  <path d="M252 74h40" stroke="#0B6E4F" stroke-width="2.5" stroke-linecap="round" opacity="1"/>
+  <path d="M252 86h32" stroke="#0B6E4F" stroke-width="2.5" stroke-linecap="round" opacity="1"/>
+  <path d="M252 98h40" stroke="#0B6E4F" stroke-width="2.5" stroke-linecap="round" opacity="1"/>
+  <path d="M252 110h24" stroke="#0B6E4F" stroke-width="2.5" stroke-linecap="round" opacity="1"/>
+</svg>
