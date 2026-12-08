@@ -1,5 +1,21 @@
 [
   {
+    "slug": "provereny-cloud-co-to-je-a-kdy-ho-vase-firma-potrebuje",
+    "title": "Prověřený cloud: co to je a kdy ho firma potřebuje",
+    "description": "Prověřený cloud je služba zapsaná ve státním katalogu. Kdo seznam vede, čím se liší od běžného cloudu a kdy na něm záleží i soukromé firmě.",
+    "date_published": "2026-12-08",
+    "date_modified": "2026-12-09",
+    "highlight": false,
+    "cta_href": "/reseni-bezpecnost",
+    "sluzby": [
+      "reseni-bezpecnost",
+      "reseni-vedeni-it"
+    ],
+    "og_image": null,
+    "tema": "Bezpečnost",
+    "obrazek": "clanek-provereny-cloud-co-to-je-a-kdy-ho-vase-firma-potrebuje.svg"
+  },
+  {
     "slug": "raynet-api-co-pres-nej-propojite-a-kdy-potrebujete-konektor",
     "title": "Raynet API: co propojíte a kdy chcete konektor",
     "description": "Obchod máte v jednom systému, účetnictví a sklad v jiných a data přepisujete ručně? Co jde předat přes API a kdy se vyplatí propojení na míru.",

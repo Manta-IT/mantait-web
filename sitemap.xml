@@ -42,7 +42,7 @@
   </url>
   <url>
     <loc>https://mantait.cz/clanky/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
@@ -652,6 +652,11 @@
   </url>
   <url>
     <loc>https://mantait.cz/clanky/raynet-api-co-pres-nej-propojite-a-kdy-potrebujete-konektor</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://mantait.cz/clanky/provereny-cloud-co-to-je-a-kdy-ho-vase-firma-potrebuje</loc>
     <lastmod>2026-12-08</lastmod>
     <priority>0.6</priority>
   </url>

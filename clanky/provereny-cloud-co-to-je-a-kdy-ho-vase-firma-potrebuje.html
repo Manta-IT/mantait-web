@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Prověřený cloud: co to je a kdy ho firma potřebuje - Manta IT</title>
+<meta name="description" content="Prověřený cloud je služba zapsaná ve státním katalogu. Kdo seznam vede, čím se liší od běžného cloudu a kdy na něm záleží i soukromé firmě.">
+<link rel="preload" href="/pisma/outfit.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/pisma/manrope.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/pisma.css?v=b885abf">
+<link rel="stylesheet" href="/sluzba.css?v=09db6ae">
+  <link rel="stylesheet" href="/mobil.css?v=64b4033">
+  <link rel="canonical" href="https://mantait.cz/clanky/provereny-cloud-co-to-je-a-kdy-ho-vase-firma-potrebuje">
+  <meta property="og:title" content="Prověřený cloud: co to je a kdy ho firma potřebuje">
+  <meta property="og:description" content="Prověřený cloud je služba zapsaná ve státním katalogu. Kdo seznam vede, čím se liší od běžného cloudu a kdy na něm záleží i soukromé firmě.">
+  <meta property="og:type" content="article">
+  <meta property="og:locale" content="cs_CZ">
+  <meta property="og:url" content="https://mantait.cz/clanky/provereny-cloud-co-to-je-a-kdy-ho-vase-firma-potrebuje">
+  <meta property="og:site_name" content="Manta IT">
+  <meta property="og:image" content="https://mantait.cz/og-image.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="manifest" href="/site.webmanifest">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Prověřený cloud: co to je a kdy ho firma potřebuje",
+    "description": "Prověřený cloud je služba zapsaná ve státním katalogu. Kdo seznam vede, čím se liší od běžného cloudu a kdy na něm záleží i soukromé firmě.",
+    "inLanguage": "cs",
+    "datePublished": "2026-12-08",
+    "dateModified": "2026-12-08",
+    "author": {"@type": "Person", "name": "Petr Kokoška", "url": "https://mantait.cz/o-mne"},
+    "publisher": {"@type": "Organization", "name": "Manta IT", "url": "https://mantait.cz/"},
+    "mainEntityOfPage": {"@type": "WebPage", "@id": "https://mantait.cz/clanky/provereny-cloud-co-to-je-a-kdy-ho-vase-firma-potrebuje"},
+    "image": "https://mantait.cz/og-image.png",
+    "about": ["Katalog cloud computingu", "Bezpečnost cloudových služeb"]
+  }
+  </script>
+  <script async src="https://www.googletagmanager.com/gtag/js?id=AW-18329667650"></script>
+  <script src="/gtag.js?v=68ac48f" defer></script>
+  <!-- Cloudflare Web Analytics (cookieless) -->
+  <script defer src="https://static.cloudflareinsights.com/beacon.min.js"
+    data-cf-beacon='{"token": "00ed8e6d70ee40719f3192866fc93c01"}'></script>
+  <style>
+  /* =====================================================================
+     Clanek -- treti uroven webu, od 8. 9. 2026 v design systemu sluzba.css.
+     Telo dodava scripts/clanek_kontrola.py (render) a pouziva tridy
+     lp-section, label, hero-*, lp-price, btn, lp-list, lp-facts, lp-table,
+     lp-faq, form-note, clanek-obraz. Tady je jejich podoba v nove palete;
+     style.css (mustek) se uz nenacita.
+     ===================================================================== */
+  .skip-link{position:absolute;left:-9999px;top:8px;z-index:50;background:var(--inkoust);color:var(--papir);
+    padding:10px 16px;border-radius:var(--r)}
+  .skip-link:focus{left:8px}
+
+  main.clanek{max-width:860px;margin:0 auto;padding:0 var(--okraj)}
+  .clanek section{padding:0}
+  .clanek h1 em,.clanek h2 em{font-style:normal;color:var(--akcent);font-weight:600}
+  .clanek h2{font-size:clamp(26px,2.8vw,36px);margin-bottom:16px;max-width:26ch}
+  .clanek h3{margin:22px 0 8px}
+  .clanek p+p,.clanek p+ul,.clanek ul+p,.clanek p+h3{margin-top:16px}
+  .clanek .lp-section>p{max-width:68ch}
+  .clanek .lp-section a:not(.btn){color:var(--akcent);text-decoration:underline;
+    text-decoration-thickness:1px;text-underline-offset:3px}
+  .clanek b{font-weight:600}
+
+  /* Hlava: nad ni je pevna lista 72 px. sluzba.css ma .hero jako mrizku
+     pro stranku sluzby, tady je to jeden sloupec. */
+  .clanek .hero{display:block;grid-template-columns:none;max-width:none;margin:0;
+    padding:124px 0 0}
+  .clanek .hero-eyebrow,.clanek .label{display:inline-block;font-family:var(--mono);font-size:12px;
+    letter-spacing:.14em;text-transform:uppercase;color:var(--tlum);margin-bottom:18px}
+  .clanek .hero-eyebrow{color:var(--akcent)}
+  .clanek h1{font-size:clamp(34px,4.6vw,58px);max-width:20ch}
+  .clanek .hero-lead{margin-top:20px;font-size:clamp(17px,1.3vw,19px);color:var(--tlum);max-width:60ch}
+  .clanek .form-note{font-family:var(--mono);font-size:12.5px;letter-spacing:.04em;color:var(--tlum)}
+  .clanek .clanek-obraz{display:block;width:min(100%,420px);height:auto;margin-top:32px}
+
+  .clanek .lp-section{padding:clamp(36px,4.5vw,56px) 0 0}
+
+  .clanek .lp-list{list-style:none;margin-top:10px;max-width:68ch}
+  .clanek .lp-list li{position:relative;padding:10px 0 10px 26px;border-bottom:1px solid var(--linka)}
+  .clanek .lp-list li::before{content:'';position:absolute;left:2px;top:19px;width:8px;height:8px;
+    border-radius:2px;background:var(--akcent)}
+
+  .clanek .lp-facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px;margin-top:22px}
+  .clanek .lp-fact{background:var(--papir-tmav);border:1px solid var(--linka);border-radius:var(--r-s);padding:18px 20px}
+  .clanek .lp-fact b{display:block;font-family:var(--display);font-weight:500;font-size:26px;
+    letter-spacing:-.03em;color:var(--akcent);line-height:1.2}
+  .clanek .lp-fact span{font-size:13.5px;color:var(--tlum)}
+
+  .clanek .lp-table-wrap{overflow-x:auto;margin-top:18px}
+  .clanek .lp-table{width:100%;border-collapse:collapse;font-size:15px}
+  .clanek .lp-table th{text-align:left;padding:12px 14px;font-family:var(--mono);font-weight:500;font-size:12px;
+    letter-spacing:.08em;text-transform:uppercase;color:var(--tlum);border-bottom:1px solid var(--inkoust);white-space:nowrap}
+  .clanek .lp-table td{padding:12px 14px;border-bottom:1px solid var(--linka);vertical-align:top}
+
+  /* FAQ: details a summary stylovane v sluzba.css (bez .znak-plus), znamenko tady. */
+  .clanek .lp-faq{margin-top:10px}
+  .clanek .lp-faq summary::after{content:'+';font-family:var(--display);font-size:24px;line-height:1;color:var(--akcent);
+    transition:transform .28s var(--krivka)}
+  .clanek .lp-faq details[open] summary::after{transform:rotate(45deg)}
+  .clanek .lp-faq p{padding:0 0 22px;color:var(--tlum);max-width:66ch}
+
+  .clanek .btn{background:var(--inkoust);color:var(--papir)}
+  .clanek .lp-price{background:var(--inkoust);color:var(--papir);border-radius:var(--r-l);
+    padding:clamp(24px,3vw,34px) clamp(22px,3vw,36px);margin-top:26px}
+  .clanek .lp-price p{color:color-mix(in srgb,var(--papir) 72%,transparent);max-width:none}
+  .clanek .lp-price b{color:var(--papir);font-family:var(--display);font-weight:400;
+    font-size:clamp(20px,2vw,26px);letter-spacing:-.02em;line-height:1.3}
+  .clanek .lp-price .btn{background:var(--papir);color:var(--inkoust)}
+  .clanek .lp-price .big{font-family:var(--display);font-size:42px;letter-spacing:-.03em;color:var(--papir);line-height:1.1}
+
+  /* Souvisejici sluzby: sklada render z meta.sluzby a web/sluzby.json (E9). */
+  .lp-souvisejici{margin:56px 0 72px}
+  .lp-souvisejici-label{display:block;font-family:var(--mono);font-size:12px;letter-spacing:.14em;
+    text-transform:uppercase;color:var(--tlum);margin-bottom:14px}
+  .lp-souvisejici ul{list-style:none;margin:0;padding:0;border-top:1px solid var(--linka)}
+  .lp-souvisejici li{border-bottom:1px solid var(--linka)}
+  .lp-souvisejici a{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 18px;padding:16px 0;
+    text-decoration:none;color:var(--inkoust)}
+  .lp-souvisejici b{font-family:var(--display);font-weight:500;font-size:19px;letter-spacing:-.02em}
+  .lp-souvisejici span{font-size:15px;color:var(--tlum);grid-column:1}
+  .lp-souvisejici small{font-family:var(--mono);font-size:12.5px;color:var(--akcent);white-space:nowrap;grid-row:1;grid-column:2}
+
+  /* Hlidac vyzev: sklada render u clanku s tema z HLIDAC_TEMATA (T0926-217). */
+  .lp-hlidac{margin:56px 0 0;background:var(--papir-tmav);border:1px solid var(--linka);border-radius:var(--r-s);padding:20px 24px}
+  .lp-hlidac-label{display:block;font-family:var(--mono);font-size:12px;letter-spacing:.14em;
+    text-transform:uppercase;color:var(--tlum);margin-bottom:8px}
+  .lp-hlidac p{margin:0;max-width:66ch}
+  .lp-hlidac a{color:var(--akcent);text-decoration:underline;
+    text-decoration-thickness:1px;text-underline-offset:3px}
+
+  footer{margin-top:0}
+
+  @media (hover:hover) and (pointer:fine){
+    .clanek .btn:hover{background:var(--akcent)}
+    .clanek .lp-price .btn:hover{background:var(--akcent-sv)}
+    .lp-souvisejici a:hover b{text-decoration:underline;text-underline-offset:4px}
+  }
+  @media (max-width:600px){
+    .clanek .hero{padding-top:104px}
+    .lp-souvisejici a{grid-template-columns:1fr}
+    .lp-souvisejici small{grid-row:auto;grid-column:1}
+  }
+  </style>
+</head>
+<body>
+<a href="#obsah" class="skip-link">Přeskočit na obsah</a>
+
+<nav>
+  <a href="/" class="znacka"><span class="znak"></span>Manta IT</a>
+  <div class="menu">
+    <a href="/#cinnost">Co dělám</a>
+    <a href="/#obory">S čím pomůžu</a>
+    <a href="/#cenik">Kolik to stojí</a>
+    <a href="/o-mne">Kdo jsem</a>
+    <a href="/clanky/" aria-current="page">Články</a>
+  </div>
+  <a href="/#napiste" class="nav-cta">Napište mi</a>
+</nav>
+
+<main id="obsah" class="clanek">
+
+<!-- TELO: sklada scripts/clanek_kontrola.py (render) z workspace/_clanky/<slug>/telo.html + meta.json.
+     Rucne psany clanek: hero (eyebrow, h1 s <em>, hero-lead, byline, ilustrace), 2-6 sekci lp-section
+     (label + h2 s <em> + odstavce, kazde cislo s inline zdrojem rel="nofollow"), posledni sekce
+     "Dalsi krok" s .lp-price a JEDNIM tlacitkem .btn. Pravidla: specs/clanky-linka/PRAVIDLA.md -->
+<section class="hero">
+  <span class="hero-eyebrow">Cloud a stát</span>
+  <h1>Prověřený cloud: co to je a <em>kdy na něm záleží i vám.</em></h1>
+  <p class="hero-lead">Prověřený cloud je lidové označení cloudových služeb zapsaných ve státním katalogu cloud computingu. Zapsat se smí jen poskytovatel, který doložil základní bezpečnostní požadavky, a úřady a obce si smějí u cloudu vybírat jen z něj. Soukromé firmy se katalog netýká přímo, jenže na jejich smlouvy dopadá oklikou.</p>
+  <p class="form-note" style="margin-top: 18px;">Petr Kokoška, Manta IT &middot; publikováno 8. prosince 2026</p>
+  <img class="clanek-obraz" src="/obrazky/clanek-provereny-cloud-co-to-je-a-kdy-ho-vase-firma-potrebuje.svg" alt="Seznam cloudových služeb s odškrtnutými položkami, které prošly ověřením, a cesta k místu rozhodnutí" width="320" height="200">
+</section>
+
+<section class="lp-section">
+  <span class="label">Co to je</span>
+  <h2>Kdo seznam vede a <em>co znamená "prověřený".</em></h2>
+  <p>Oficiální název zní katalog cloud computingu a vede ho Digitální a informační agentura. Podle <a href="https://dia.gov.cz/oha/katalog-cloud-computingu/" rel="nofollow">stránky agentury</a> je to seznam, ve kterém se vedou údaje o poptávkách, poskytovatelích a nabídkách cloud computingu a o cloudu, který využívají orgány veřejné správy. Slovo "prověřený" se v zákoně nevyskytuje, používá ho metodika agentury a míní tím, že zapsané služby splnily základní požadavky na důvěrnost, integritu a dostupnost zpracovávaných informací.</p>
+  <p>Bezpečnostní stránku hlídá Národní úřad pro kybernetickou a informační bezpečnost (NÚKIB). Podle <a href="https://www.zakonyprolidi.cz/cs/2000-365" rel="nofollow">zákona o informačních systémech veřejné správy</a> kontroluje, zda cloud poskytovaný úřadům splňuje požadavky, a požadavky na zápis stanoví jeho vyhláška. Platná vyhláška č. 505/2025 Sb. je <a href="https://www.zakonyprolidi.cz/cs/2025-505" rel="nofollow">účinná od 1. 1. 2026</a>.</p>
+</section>
+
+<section class="lp-section">
+  <span class="label">Rozdíl proti běžnému cloudu</span>
+  <h2>Čím se zapsaná služba liší od <em>běžného předplatného.</em></h2>
+  <p>Běžný cloud si koupíte kartou za pět minut a nikdo se vás neptá, kdo za službou stojí. U zapsané služby se ptá stát. Poskytovatel musí mít podle <a href="https://www.zakonyprolidi.cz/cs/2025-505" rel="nofollow">vyhlášky</a> sídlo nebo bydliště v členském státě Evropské unie, nebo tam určit svého zástupce, a nesmí mít v posledních letech pravomocné přestupky proti zákonu o kybernetické bezpečnosti.</p>
+  <p>Druhá část je papírová: certifikace, penetrační test, zhodnocení zdrojů rizik a auditní zpráva o plánu kontinuity provozu a obnovy po havárii. Tu musí vyhotovit někdo nezávislý na poskytovateli a musí z ní plynout, že se plány skutečně testovaly. Vyhláška za takový doklad uznává například atestaci SOC 2 Type 2 nebo certifikát podle normy ISO 22301.</p>
+  <p>Zápis tedy neříká, že služba je nejlepší nebo nejlevnější. Říká, že za ní existují dohledatelné doklady o zabezpečení a obnově. Kdo zápis nemá, může být stejně dobrý, jen to nemá čím prokázat.</p>
+</section>
+
+<section class="lp-section">
+  <span class="label">Kdo ho musí používat</span>
+  <h2>Úřady musí, soukromá firma <em>nemusí.</em></h2>
+  <p>Pro státní orgány a obce je to pravidlo. <a href="https://www.zakonyprolidi.cz/cs/2000-365" rel="nofollow">Zákon</a> v § 6l říká, že orgán veřejné správy může využívat pouze cloud, který splňuje požadavky a je poskytovaný poskytovatelem státního cloudu nebo poskytovatelem zapsaným v katalogu. Soukromé firmy takovou povinnost nemají. Metodika agentury počítá s tím, že subjekty, na které se zákon nevztahuje, mohou zapsané služby využívat <a href="https://www.dia.gov.cz/wp-content/uploads/2023/04/Metodika_pro_praci_s_katalogem_cloud_computingu_a_katalogem_sluzeb_cloud_computingu_-_v1-3.pdf" rel="nofollow">dobrovolně</a>.</p>
+  <p>Ptát se vás na něj ale začnou lidé, kterým dodáváte. Kdo prodává úřadům a obcím software, hosting nebo službu, která běží v cloudu, narazí na požadavek zadavatele, ať běží na zapsané službě. Stejně se dá čekat i u odběratelů, na které dopadá zákon o kybernetické bezpečnosti. Ti musí podle <a href="https://www.zakonyprolidi.cz/cs/2025-505" rel="nofollow">zákona (§ 13 odst. 5)</a> vybírat dodavatele v souladu s bezpečnostními opatřeními a promítnout požadavky do smlouvy s ním. Dodavatel regulované firmy sám regulovaným subjektem není, požadavky ale dostane ve smlouvě. Jak taková smlouva vypadá, jsem popsal v článku <a href="/clanky/odberatel-po-vas-chce-bezpecnost-co-podepisujete-kdyz">Odběratel po vás chce bezpečnost: co podepisujete</a>.</p>
+</section>
+
+<section class="lp-section">
+  <span class="label">Jak to souvisí se suverenitou</span>
+  <h2>Prověřený cloud a evropská suverenita jsou <em>dvě různé věci.</em></h2>
+  <p>Kdo hledá "prověřený cloud", často skončí u evropských pravidel suverenity, kterou jsem rozebral zvlášť v článku <a href="/clanky/eu-resi-zavislost-na-americkem-cloudu-co-znamena-cloudova">EU rámec cloudové suverenity</a>. Obě témata řeší důvěru v cloud, ale z opačné strany. Katalog ptá, zda poskytovatel splnil bezpečnostní požadavky. Evropský rámec ptá, na čí právo a čí systémy se služba spoléhá.</p>
+  <p>Evropská komise k svému rámci v červnu 2026 napsala, že "vyzývá všechny organizace, veřejné i soukromé, aby si tento rámec přečetly a používaly ho" (<a href="https://commission.europa.eu/news-and-media/news/sovereign-cloud-framework-explained-2026-06-01_en" rel="nofollow">Evropská komise, 1. 6. 2026</a>; originál: "encourages all organisations, both public and private, to consult and use this framework"). Pro menší českou firmu z toho plyne jedno: obě sady otázek se vám hodí jako kontrolní seznam, žádná z nich vám zatím nic nenařizuje.</p>
+</section>
+
+<section class="lp-section">
+  <span class="label">Co si ověřit</span>
+  <h2>Pět otázek ke každé cloudové službě, <em>na které firma spoléhá.</em></h2>
+  <p>Seznam vznikl pro úřady, ale funguje i pro firmu. Projděte jím služby, bez kterých by se u vás zastavila práce: účetnictví, e-mail, sklad, zakázkový systém.</p>
+  <ul>
+    <li>Je poskytovatel zapsaný v katalogu cloud computingu? Aktuální seznam je ve vyhledávači, který agentura na své stránce nabízí. Zápis může u konkrétní služby chybět, i když je poskytovatel jinak solidní, protože se zapisují konkrétní nabídky.</li>
+    <li>Kde sídlí poskytovatel a koho zastupuje v Evropské unii? Bez odpovědi na to nevíte, na koho se obrátit při sporu.</li>
+    <li>Má službu nezávisle ověřenou, třeba atestací SOC 2 Type 2 nebo certifikátem ISO 22301, a smíte si zprávu vyžádat?</li>
+    <li>Kdy někdo naposledy zkusil obnovu po výpadku, ne jen napsal plán? Auditní zpráva ve vyhlášce výslovně chce doložit testování plánů.</li>
+    <li>Co řekne smlouva o dodavateli poskytovatele? Pokud služba stojí na dalším cloudu, ptejte se i na něj.</li>
+  </ul>
+  <p>Odpovědi si zapište. Za rok, až se vás odběratel zeptá, budete mít podklad a nebudete ho shánět v panice.</p>
+</section>
+
+<section class="lp-section" style="padding-top: 0; padding-bottom: 80px;">
+  <span class="label">Další krok</span>
+  <h2>Co s tím <em>teď.</em></h2>
+  <p>Pokud neprodáváte úřadům a obcím, žádný z vašich odběratelů nespadá pod zákon o kybernetické bezpečnosti a cloud používáte hlavně na e-mail a běžné kancelářské věci, zápis v katalogu řešit nemusíte. Stačí vám vědět, kde máte data a kdo je vám v případě výpadku vrátí. Jakmile ale podepisujete smlouvu, kde se objeví slova "bezpečnostní požadavky", bude se hodit vědět, zda se vás zákon týká.</p>
+  <div class="lp-price">
+    <p><b>Řeknu vám, jestli se vás nový zákon o kybernetické bezpečnosti týká, a doporučím, kdo vám případné požadavky splní.</b></p>
+    <p style="margin-top: 18px;"><a href="/reseni-bezpecnost" class="btn">Prověřit firmu</a></p>
+  </div>
+</section>
+
+
+<aside class="lp-souvisejici" aria-label="Souvisejici sluzby">
+  <span class="lp-souvisejici-label">K tomuhle tématu na webu</span>
+  <ul>
+    <li><a href="/reseni-bezpecnost"><b>Zákon o kybernetické bezpečnosti</b><span>Za pět minut zjistíte, jestli na vás zákon dopadá a co po vás chce.</span></a></li>
+    <li><a href="/reseni-vedeni-it"><b>Dlouhodobé vedení IT</b><small>od 50 000 Kč měsíčně</small><span>Celá cesta na paušál. Vy se k IT vracíte jen na poradách.</span></a></li>
+  </ul>
+</aside>
+</main>
+
+<footer>
+  <div class="obsah pata">
+    <span>Petr Kokoška, Manta IT</span>
+    <span>Sukova 311, 257 22 Čerčany &middot; IČO: 04158351 &middot; <a href="/soukromi">Osobní údaje</a></span>
+  </div>
+</footer>
+
+<script src="/mobil.js?v=1bc92b7" defer></script>
+<script src="/odkud.js?v=8e800fa" defer></script>
+</body>
+</html>
