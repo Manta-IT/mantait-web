@@ -1,5 +1,21 @@
 [
   {
+    "slug": "predikce-zasob-s-ai-kdy-funguje-a-co-potrebuje-z-vasich-dat",
+    "title": "Predikce zásob s AI: kdy funguje a co potřebuje z dat",
+    "description": "Chcete, aby AI spočítala, co a kdy objednat? Rozhodují dva roky čisté historie a jedno místo pro stav zásob, ne model. Jak si to ověřit.",
+    "date_published": "2026-12-01",
+    "date_modified": "2026-12-08",
+    "highlight": false,
+    "cta_href": "/reseni-mapa-firmy",
+    "sluzby": [
+      "reseni-mapa-firmy",
+      "reseni-propojeni"
+    ],
+    "og_image": null,
+    "tema": "AI",
+    "obrazek": "clanek-predikce-zasob-s-ai-kdy-funguje-a-co-potrebuje-z-vasich-dat.svg"
+  },
+  {
     "slug": "digitalni-pas-vyrobku-data-ktera-budete-muset-mit-ke",
     "title": "Digitální pas výrobku: jaká data budete muset mít",
     "description": "Nové evropské nařízení o ekodesignu zavádí digitální pas výrobku. Co to znamená pro výrobce a dodavatele dílů a co si majitel ověří už dnes.",
