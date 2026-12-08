@@ -594,8 +594,8 @@
               <div class="okno">
                 <div class="okno-hlava"><b>Zakázka 2026-0412</b><span class="tl-m vedl pinovany">Protokol PDF<i class="spend">1</i></span></div>
                 <div class="fotky">
-                  <figure><img src="/obrazky/navrh/vyjezd-prodejna.webp?v=946c6b9" alt="Fotka z výjezdu: štít prodejny" width="427" height="640" loading="lazy"><figcaption>před</figcaption></figure>
-                  <figure><img src="/obrazky/navrh/vyjezd-areal.webp?v=946c6b9" alt="Fotka z výjezdu: areál zákazníka" width="480" height="640" loading="lazy"><figcaption>areál</figcaption></figure>
+                  <figure><img src="/obrazky/navrh/vyjezd-prodejna.webp?v=ae76012" alt="Fotka z výjezdu: štít prodejny" width="427" height="640" loading="lazy"><figcaption>před</figcaption></figure>
+                  <figure><img src="/obrazky/navrh/vyjezd-areal.webp?v=ae76012" alt="Fotka z výjezdu: areál zákazníka" width="480" height="640" loading="lazy"><figcaption>areál</figcaption></figure>
                 </div>
                 <ol class="osa-z">
                   <li class="hot"><i></i><span>Zákazník nahlásil závadu</span><time>po 8:12</time></li>
@@ -947,6 +947,7 @@
     </div>
 
     <form class="panel" id="formular" method="post" action="/api/kontakt">
+      <input type="hidden" name="odkud" value="">
       <input type="hidden" name="cesta" id="poleCesta" value="zprava">
       <input class="hp" type="text" name="kontrolni_udaj" tabindex="-1" autocomplete="off" aria-hidden="true">
       <div class="pole">
@@ -986,6 +987,7 @@
 <!-- ============ OBJEDNAVKA: dialog ============ -->
 <dialog class="objednavka" id="objednat" aria-labelledby="objednat-nadpis">
   <form method="post" action="/api/kontakt" id="objednat-form">
+    <input type="hidden" name="odkud" value="">
     <button type="button" class="zavrit" aria-label="Zavřít" data-zavrit><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
     <h2 id="objednat-nadpis">Chci návrh aplikace</h2>
     <p class="uvod">Napište pár vět o tom, co má aplikace umět. Do jednoho pracovního dne se ozvu, domluvíme úvodní hovor a řeknu cenu.</p>
@@ -1139,5 +1141,6 @@ prepinac('pripady-tl', '.upripad', 'pripad', 'detail');
 })();
 </script>
 <script src="/mobil.js?v=1bc92b7" defer></script>
+<script src="/odkud.js?v=8e800fa" defer></script>
 </body>
 </html>
