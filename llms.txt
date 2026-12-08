@@ -141,6 +141,7 @@ Cílovka: majitelé a jednatelé firem do 250 zaměstnanců v ČR, kteří mají
 - [Schvalujete zakázky v chatu? Kde je pak najdete](https://mantait.cz/clanky/schvalujete-zakazky-ve-whatsappu-kde-pak-firma-hleda-kdo-co): Změnu zakázky nebo slevu jste odsouhlasili v chatu a po čase neví nikdo, kdo to schválil. Co sepsat, aby rozhodnutí nezůstala v soukromých telefonech.
 - [Digitální pas výrobku: jaká data budete muset mít](https://mantait.cz/clanky/digitalni-pas-vyrobku-data-ktera-budete-muset-mit-ke): Nové evropské nařízení o ekodesignu zavádí digitální pas výrobku. Co to znamená pro výrobce a dodavatele dílů a co si majitel ověří už dnes.
 - [Predikce zásob s AI: kdy funguje a co potřebuje z dat](https://mantait.cz/clanky/predikce-zasob-s-ai-kdy-funguje-a-co-potrebuje-z-vasich-dat): Chcete, aby AI spočítala, co a kdy objednat? Rozhodují dva roky čisté historie a jedno místo pro stav zásob, ne model. Jak si to ověřit.
+- [Platíte za cloud, který nikdo nepoužívá?](https://mantait.cz/clanky/platite-za-cloud-ktery-nikdo-nepouziva-kde-firma-tise): Účty po lidech, kteří odešli, drahý tarif a zapomenutá zkušební služba. Jak jednou za čtvrt roku zjistit, za co firma platí zbytečně.
 
 ## Co Manta IT není
 

@@ -1,5 +1,20 @@
 [
   {
+    "slug": "platite-za-cloud-ktery-nikdo-nepouziva-kde-firma-tise",
+    "title": "Platíte za cloud, který nikdo nepoužívá?",
+    "description": "Účty po lidech, kteří odešli, drahý tarif a zapomenutá zkušební služba. Jak jednou za čtvrt roku zjistit, za co firma platí zbytečně.",
+    "date_published": "2026-12-01",
+    "date_modified": "2026-12-08",
+    "highlight": false,
+    "cta_href": "/reseni-vedeni-it",
+    "sluzby": [
+      "reseni-vedeni-it"
+    ],
+    "og_image": null,
+    "tema": "IT rozpočet a náklady",
+    "obrazek": "clanek-platite-za-cloud-ktery-nikdo-nepouziva-kde-firma-tise.svg"
+  },
+  {
     "slug": "predikce-zasob-s-ai-kdy-funguje-a-co-potrebuje-z-vasich-dat",
     "title": "Predikce zásob s AI: kdy funguje a co potřebuje z dat",
     "description": "Chcete, aby AI spočítala, co a kdy objednat? Rozhodují dva roky čisté historie a jedno místo pro stav zásob, ne model. Jak si to ověřit.",

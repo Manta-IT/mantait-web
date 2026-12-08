@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" role="img" aria-label="Tři placené služby mají cestu k uživatelům, dvě cihlově orámované ji nemají a vedou k nim přerušované linky od kruhu, kde se o nich rozhoduje" fill="none">
+<title>Tři placené služby mají cestu k uživatelům, dvě cihlově orámované ji nemají a vedou k nim přerušované linky od kruhu, kde se o nich rozhoduje</title>
+  <circle cx="44" cy="100" r="22" fill="#CFE3D9" stroke="#0B6E4F" stroke-width="2"/>
+  <circle cx="44" cy="100" r="6" fill="#0B6E4F" stroke="#0B6E4F" stroke-width="1.5"/>
+  <path d="M64 91C90 79 94 66 124 66" stroke="#0B6E4F" stroke-width="1.8" stroke-linecap="round" stroke-dasharray="4 5" opacity="1"/>
+  <path d="M64 109C90 121 94 134 124 134" stroke="#0B6E4F" stroke-width="1.8" stroke-linecap="round" stroke-dasharray="4 5" opacity="1"/>
+  <rect x="124" y="18" width="64" height="28" rx="4" fill="#E7EAE6" stroke="#101413" stroke-width="1.5" opacity="1"/>
+  <path d="M134 28h40" stroke="#C3CAC4" stroke-width="2" stroke-linecap="round" opacity="1"/>
+  <path d="M134 37h26" stroke="#C3CAC4" stroke-width="2" stroke-linecap="round" opacity="1"/>
+  <path d="M188 32H260" stroke="#0B6E4F" stroke-width="1.8" stroke-linecap="round" opacity="1"/>
+  <rect x="260" y="21" width="32" height="22" rx="4" fill="#FBFBF9" stroke="#0B6E4F" stroke-width="1.5" opacity="1"/>
+  <path d="M268 32h16" stroke="#0B6E4F" stroke-width="2" stroke-linecap="round" opacity="1"/>
+  <rect x="124" y="86" width="64" height="28" rx="4" fill="#E7EAE6" stroke="#101413" stroke-width="1.5" opacity="1"/>
+  <path d="M134 96h40" stroke="#C3CAC4" stroke-width="2" stroke-linecap="round" opacity="1"/>
+  <path d="M134 105h26" stroke="#C3CAC4" stroke-width="2" stroke-linecap="round" opacity="1"/>
+  <path d="M188 100H260" stroke="#0B6E4F" stroke-width="1.8" stroke-linecap="round" opacity="1"/>
+  <rect x="260" y="89" width="32" height="22" rx="4" fill="#FBFBF9" stroke="#0B6E4F" stroke-width="1.5" opacity="1"/>
+  <path d="M268 100h16" stroke="#0B6E4F" stroke-width="2" stroke-linecap="round" opacity="1"/>
+  <rect x="124" y="154" width="64" height="28" rx="4" fill="#E7EAE6" stroke="#101413" stroke-width="1.5" opacity="1"/>
+  <path d="M134 164h40" stroke="#C3CAC4" stroke-width="2" stroke-linecap="round" opacity="1"/>
+  <path d="M134 173h26" stroke="#C3CAC4" stroke-width="2" stroke-linecap="round" opacity="1"/>
+  <path d="M188 168H260" stroke="#0B6E4F" stroke-width="1.8" stroke-linecap="round" opacity="1"/>
+  <rect x="260" y="157" width="32" height="22" rx="4" fill="#FBFBF9" stroke="#0B6E4F" stroke-width="1.5" opacity="1"/>
+  <path d="M268 168h16" stroke="#0B6E4F" stroke-width="2" stroke-linecap="round" opacity="1"/>
+  <rect x="124" y="52" width="64" height="28" rx="4" fill="#FBFBF9" stroke="#9A3F2B" stroke-width="1.8" opacity="1"/>
+  <path d="M134 62h40" stroke="#9AA29E" stroke-width="2" stroke-linecap="round" opacity="1"/>
+  <path d="M134 71h26" stroke="#9AA29E" stroke-width="2" stroke-linecap="round" opacity="1"/>
+  <rect x="124" y="120" width="64" height="28" rx="4" fill="#FBFBF9" stroke="#9A3F2B" stroke-width="1.8" opacity="1"/>
+  <path d="M134 130h40" stroke="#9AA29E" stroke-width="2" stroke-linecap="round" opacity="1"/>
+  <path d="M134 139h26" stroke="#9AA29E" stroke-width="2" stroke-linecap="round" opacity="1"/>
+</svg>
