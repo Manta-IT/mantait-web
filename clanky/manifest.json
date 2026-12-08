@@ -1,5 +1,21 @@
 [
   {
+    "slug": "raynet-api-co-pres-nej-propojite-a-kdy-potrebujete-konektor",
+    "title": "Raynet API: co propojíte a kdy chcete konektor",
+    "description": "Obchod máte v jednom systému, účetnictví a sklad v jiných a data přepisujete ručně? Co jde předat přes API a kdy se vyplatí propojení na míru.",
+    "date_published": "2026-12-08",
+    "date_modified": "2026-12-08",
+    "highlight": false,
+    "cta_href": "/reseni-propojeni",
+    "sluzby": [
+      "reseni-propojeni",
+      "raynet"
+    ],
+    "og_image": null,
+    "tema": "Automatizace",
+    "obrazek": "clanek-raynet-api-co-pres-nej-propojite-a-kdy-potrebujete-konektor.svg"
+  },
+  {
     "slug": "stat-zaplati-digitalni-audit-firmy-co-z-nej-ma-vzejit-aby-k-2",
     "title": "Co má vzejít z digitálního auditu firmy",
     "description": "Dotace na digitální audit skončila 1. 12. 2025, smysl auditu ale zůstal. Co z něj má vzejít, aby zpráva neskončila v šuplíku?",
