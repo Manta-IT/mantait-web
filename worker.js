@@ -129,7 +129,8 @@ Manta IT | mantait.cz | ${TEL}`;
         // Tenhle mail jde na adresu z formulare, tedy potencialne na adresu
         // obeti. Bez srazeni a stropu by utocnik psal odstavce cizim lidem
         // z nasi domeny s platnym SPF i DKIM (OWASP review 8. 9., H2).
-        const t = String(d.termin || '').replace(/[\r\n]+/g, ' ').trim().slice(0, 60);
+        // Jen tvar, ktery sklada vyber na strance ("pondělí 5. 1. dopoledne"); volny text by byl vzkaz utocnika.
+        const t = /^\p{L}{4,10} \d{1,2}\. \d{1,2}\. (dopoledne|odpoledne)$/u.test(d.termin) ? d.termin : '';
         return `Dobrý den,
 
 termín ${t || 'jste vybrali'} jsem si poznamenal a potvrdím vám ho
