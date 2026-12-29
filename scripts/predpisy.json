@@ -53,7 +53,7 @@
    "id": "Z07",
    "vzor": "bez dph",
    "kontext": "(licenc|rocne|mesicne|dodavatel)[^.]{0,60}bez dph|bez dph[^.]{0,40}(licenc|dodavatel)",
-   "proc": "u vlastni ceny \"nejsem platce DPH\", nikdy \"bez DPH\" (u ceny dodavatele smi)"
+   "proc": "u vlastni ceny \"nejsem platce DPH\", nikdy \"bez DPH\"; u ceny dodavatele \"+ DPH\""
   },
   {
    "id": "Z20",
