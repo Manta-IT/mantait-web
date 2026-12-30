@@ -40,7 +40,8 @@
 <p>Vyplňte obor a území firmy, pošleme e-mail, jakmile vyjde výzva, která na ně sedí.</p>
 <form method="post" action="/api/hlidac">
   <p><label for="h-email">E-mail</label><br><input id="h-email" name="email" type="email" required autocomplete="email"></p>
-  <p><label for="h-region">Území (MAS nebo kraj)</label><br><input id="h-region" name="region" type="text" required maxlength="200"></p>
+  <p><label for="h-region">Kraj</label><br><input id="h-region" name="region" type="text" required maxlength="200" list="h-kraje"></p>
+  <datalist id="h-kraje"><option value="Praha"><option value="Středočeský"><option value="Jihočeský"><option value="Plzeňský"><option value="Karlovarský"><option value="Ústecký"><option value="Liberecký"><option value="Královéhradecký"><option value="Pardubický"><option value="Vysočina"><option value="Jihomoravský"><option value="Olomoucký"><option value="Zlínský"><option value="Moravskoslezský"></datalist>
   <p><label for="h-obor">Obor</label><br><input id="h-obor" name="obor" type="text" required maxlength="200"></p>
   <p><label><input name="souhlas" type="checkbox" value="ano" required> Souhlasím se zasíláním e-mailu o nových dotačních výzvách pro vybraný obor a území. Zprávu posíláme jen při nové výzvě. Odhlásit se dá jedním klikem v patičce e-mailu.</label></p>
   <div class="hp-field" aria-hidden="true">

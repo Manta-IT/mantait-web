@@ -9,7 +9,7 @@
 // musi chodit z tehoz jmena jako web, jinak je podezrela uz z principu.
 import PORTAL from './_pristup/portal.js';
 import { overToken, validujDavku, vlozVodoznak } from './pristup.js';
-import { odhlas, potvrd, prihlas, validujPrihlaseni } from './souhlas.js';
+import { EMAIL_RE, odhlas, potvrd, prihlas, validujPrihlaseni } from './souhlas.js';
 
 // Verze zneni souhlasu u checkboxu hlidace v dotazniku = sekce 2 deliverables/2026-09-26_koncept-souhlas-hlidac-vyzev.md (schvaleno T0926-243).
 const ZNENI_HLIDAC_DOTAZNIK = 'dotaznik-v1-2026-09-26';
@@ -283,7 +283,7 @@ async function handleForm(request, env, formName, ctx) {
   if (!email && !telefon) {
     return chybaUzivatele('Chybí e-mail i telefon, takže bych neměl jak odpovědět.');
   }
-  if (email && !/^[^@\s]+@[^@\s.]+\.[^@\s]+$/.test(email)) {
+  if (email && !EMAIL_RE.test(email)) {
     return chybaUzivatele('E-mailová adresa nevypadá platně.');
   }
   for (const f of form.povinne || []) {
@@ -346,14 +346,10 @@ async function handleForm(request, env, formName, ctx) {
   // Redirect prihlas() se zahazuje -- dotaznik vzdy konci na /dekujeme.
   if (formName === 'dotaznik' && data.hlidac === 'ano' && email) {
     const udaje = { adresa: email.toLowerCase(), region: String(data.mas || '').trim().slice(0, 100), obor: '' };
-    const posta = {
-      puvod: new URL(request.url).origin,
-      posli: async (to, predmet, telo) => sendMail(await accessToken(env), to, predmet, telo),
-    };
     let selhal = false;
     try {
       const r = await prihlas(env, ctx, udaje, 'dotaznik', ZNENI_HLIDAC_DOTAZNIK,
-                              request.headers.get('cf-connecting-ip') || '', posta);
+                              request.headers.get('cf-connecting-ip') || '', postaHlidace(request, env));
       selhal = Boolean(r && r.status >= 400);
     } catch {
       selhal = true;
@@ -368,6 +364,12 @@ async function handleForm(request, env, formName, ctx) {
   return Response.redirect(new URL((hodnota(form.dekujeme, data, formName) || '/dekujeme') + (zdroj ? `?zdroj=${zdroj}` : ''), request.url), 303);
 }
 
+const postaHlidace = (request, env) => ({
+  puvod: new URL(request.url).origin,
+  spravce: NOTIFY_TO,
+  posli: async (to, predmet, telo) => sendMail(await accessToken(env), to, predmet, telo),
+});
+
 // Prihlaseni k hlidaci vyzev (T0926-211). Honeypot i chyby jako handleForm, ale bez
 // notifikace Petrovi: zapis `zapsan` + potvrzovaci mail resi prihlas() v souhlas.js.
 async function handleHlidac(request, env, ctx) {
@@ -379,12 +381,9 @@ async function handleHlidac(request, env, ctx) {
   if (data.website || data.kontrolni_udaj) return hotovo;
   const udaje = validujPrihlaseni(data);
   if (udaje.chyba) return errorPage(udaje.chyba, { status: 400, zpet: '/hlidac-vyzev' });
-  const posta = {
-    puvod: new URL(request.url).origin,
-    posli: async (to, predmet, telo) => sendMail(await accessToken(env), to, predmet, telo),
-  };
   const r = await prihlas(env, ctx, udaje, 'web-hlidac', 'ZNENI_V0',
-                          request.headers.get('cf-connecting-ip') || '', posta);
+                          request.headers.get('cf-connecting-ip') || '', postaHlidace(request, env));
+  if (r?.status === 429) return errorPage('Dnes už další přihlášky nepřijímáme, zkuste to prosím zítra.', { status: 429, zpet: '/hlidac-vyzev' });
   return r || hotovo;
 }
 

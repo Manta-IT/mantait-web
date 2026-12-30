@@ -29,7 +29,7 @@ globalThis.fetch = async (url, init) => {
 
 const radky = [];
 const db = {
-  prepare: (sql) => ({ bind: (...a) => ({ run: async () => { radky.push({ sql, a }); return {}; } }) }),
+  prepare: (sql) => ({ bind: (...a) => ({ run: async () => { radky.push({ sql, a }); return {}; }, first: async () => { if (sql.startsWith('INSERT')) radky.push({ sql, a }); return { id: 1, poradi: 1 }; } }) }),
 };
 const env = {
   GMAIL_CLIENT_ID: 'x', GMAIL_CLIENT_SECRET: 'x', GMAIL_REFRESH_TOKEN: 'x',
@@ -107,8 +107,8 @@ try {
   assert.equal(radky.length, 1);
   assert.ok(logy.some((l) => l.includes('"event":"hlidac.rate_limited"')));
 
-  // krit. 3: klik na odkaz z mailu -> 303 potvrzeno + radek potvrzen
-  res = await worker.fetch(req(`/api/souhlas/potvrd?t=${encodeURIComponent(token)}`), env, null);
+  // krit. 3: tlacitko na strance z odkazu -> 303 potvrzeno + radek potvrzen
+  res = await worker.fetch(req(`/api/souhlas/potvrd?t=${encodeURIComponent(token)}`, { method: 'POST' }), env, null);
   assert.equal(res.status, 303);
   assert.ok(res.headers.get('Location').endsWith('/hlidac-vyzev/potvrzeno'));
   assert.equal(radky.length, 2);
@@ -136,10 +136,10 @@ try {
     assert.equal(radky.length, 2, `${co}: 0 novych radku`);
   }
   const t29 = await podpisSouhlas(ADRESA, casIso(ted - 29 * DEN), 'potvrdit', KLIC);
-  res = await worker.fetch(req(`/api/souhlas/potvrd?t=${encodeURIComponent(t29)}`), env, null);
+  res = await worker.fetch(req(`/api/souhlas/potvrd?t=${encodeURIComponent(t29)}`, { method: 'POST' }), env, null);
   assert.equal(res.status, 303, '29 dni zpet plati');
   assert.equal(radky.length, 3);
-  res = await worker.fetch(req(`/api/souhlas/potvrd?t=${encodeURIComponent(t29)}`, { method: 'POST' }), env, null);
+  res = await worker.fetch(req(`/api/souhlas/potvrd?t=${encodeURIComponent(t29)}`, { method: 'DELETE' }), env, null);
   assert.equal(res.status, 405);
 
   // krit. 8: bez DB nebo bez klice -> 503, nic nezapsano ani odeslano

@@ -11,7 +11,12 @@ export const PLATNOST_POTVRZENI_DNU = 30;          // odhlaseni neexpiruje
 
 const enc = new TextEncoder();
 const DEN_MS = 86400000;
-const EMAIL_RE = /^[^@\s]+@[^@\s.]+\.[^@\s]+$/;
+// Totez, co pusti <input type="email">, a tecka v domene. `text<obet@x.cz>` by do hlavicky To dostal cizi text.
+export const EMAIL_RE = /^[a-z0-9.!#$%&'*+/=?^_`{|}~-]+@[a-z0-9-]+(\.[a-z0-9-]+)+$/i;
+// 30. 12. 2026 poslali roboti za den 24 cizich adres s uzemim "US" a na kazdou odesel mail z Petrovy schranky.
+const KRAJE = /prah|stredoces|jihoces|budejov|plzen|karlov|usteck|usti nad|liberec|hradec|pardubic|vysocin|jihlav|jihomorav|brno|olomou|zlin|moravskoslez|ostrav/;
+const bezHacku = (s) => s.normalize('NFD').replace(/\p{M}/gu, '').toLowerCase();
+const PRIHLASEK_DENNE = 20;                        // dohromady za vsechny; kazda = mail na neoverenou adresu
 
 function b64url(bytes) {
   let s = '';
@@ -74,7 +79,8 @@ export function validujPrihlaseni(data) {
   if (data.souhlas !== 'ano') return { chyba: 'Bez souhlasu se zasíláním upozornění vás nemohu přihlásit.' };
   const region = radek(data.region);
   const obor = radek(data.obor);
-  if (!region || !obor) return { chyba: 'Vyplňte prosím region i obor.' };
+  if (!KRAJE.test(bezHacku(region))) return { chyba: 'Napište prosím kraj, třeba Vysočina.' };
+  if (!obor) return { chyba: 'Vyplňte prosím obor.' };
   return { adresa, region, obor };
 }
 
@@ -86,22 +92,48 @@ async function zapisUdalost(db, { adresa, udalost, zdroj, cas, zneni, region, ob
 const PREDMET = 'Potvrďte přihlášení k hlídači výzev';
 // ZNENI_V0: placeholder, finalni text schvaluje Petr (T0926-219).
 const teloMailu = (odkaz) => `Přihlášení k hlídači dotačních výzev potvrďte tímto odkazem: ${odkaz}\n\n`
+  + 'Nežádali jste o nic? Mail smažte, nic dalšího nepřijde.\n\n'
   + 'Petr Kokoška\nManta IT | mantait.cz';
 
-/** Zapise 'zapsan' a posle potvrzovaci mail. Bez env.DB / klice -> Response 503.
- *  posta = { posli(to, predmet, telo), puvod: 'https://host' } -- odesilani dodava worker.js. */
+const PLNO = `Do hlídače výzev dnes přišlo ${PRIHLASEK_DENNE} přihlášek, další web do zítřka odmítá. `
+  + 'Nejspíš to jsou roboti s cizími adresami.';
+
+/** Zapise 'zapsan' a posle potvrzovaci mail, na jednu adresu nejvys jeden za den. Bez env.DB / klice -> Response 503,
+ *  nad dennim stropem 429. posta = { posli(to, predmet, telo), puvod: 'https://host', spravce } -- dodava worker.js. */
 export async function prihlas(env, ctx, udaje, zdroj, zneniVerze, ip, posta) {
   const klic = env.MANTA_SOUHLAS_KLIC;
   if (!env.DB || !klic) return new Response('Service unavailable', { status: 503 });
   if (!ZDROJE_WEB.includes(zdroj)) throw new Error(`neznamy zdroj: ${zdroj}`);
   const cas = casIso(Date.now());
-  await zapisUdalost(env.DB, { ...udaje, udalost: 'zapsan', zdroj, cas, zneni: zneniVerze, ip });
+  const dnes = cas.slice(0, 10);
+  // Podminky a zapis v jednom prikazu, jinak by soubezne prihlasky strop preskocily.
+  const zapis = await env.DB.prepare('INSERT INTO souhlas_udalosti (adresa, udalost, zdroj, cas, zneni, region, obor, ip) SELECT ?1, ?2, ?3, ?4, ?5, ?6, ?7, ?8 '
+    + `WHERE (SELECT count(*) FROM souhlas_udalosti WHERE udalost = ?2 AND cas >= ?9) < ${PRIHLASEK_DENNE} `
+    + 'AND NOT EXISTS (SELECT 1 FROM souhlas_udalosti WHERE udalost = ?2 AND cas >= ?9 AND adresa = ?1) RETURNING id')
+    .bind(udaje.adresa, 'zapsan', zdroj, cas, zneniVerze, udaje.region, udaje.obor, ip, dnes).first();
+  if (!zapis) {
+    // Znama adresa dostane stejnou odpoved jako nova, aby neslo zjistit, kdo je prihlaseny.
+    const znama = await env.DB.prepare("SELECT 1 FROM souhlas_udalosti WHERE udalost = 'zapsan' AND cas >= ? AND adresa = ?").bind(dnes, udaje.adresa).first();
+    return znama ? null : new Response('Too many requests', { status: 429 });
+  }
   console.log(JSON.stringify({ event: 'hlidac.zapsan', zdroj }));
   const t = await podpisSouhlas(udaje.adresa, cas, 'potvrdit', klic);
   const odkaz = `${posta.puvod}/api/souhlas/potvrd?t=${encodeURIComponent(t)}`;
-  const mail = posta.posli(udaje.adresa, PREDMET, teloMailu(odkaz))
-    .catch((e) => console.error(JSON.stringify({ event: 'hlidac.mail_selhal', zdroj, chyba: String(e?.message || e) })));
-  if (ctx) ctx.waitUntil(mail); else await mail;
+  const selhal = (e) => console.error(JSON.stringify({ event: 'hlidac.mail_selhal', zdroj, chyba: String(e?.message || e) }));
+  const maily = async () => {
+    try {
+      await posta.posli(udaje.adresa, PREDMET, teloMailu(odkaz));
+    } catch (e) {
+      selhal(e);
+      await env.DB.prepare('DELETE FROM souhlas_udalosti WHERE id = ?').bind(zapis.id).run();   // bez mailu at to clovek smi hned zkusit znovu
+      return;
+    }
+    try {
+      const { poradi } = await env.DB.prepare("SELECT count(*) AS poradi FROM souhlas_udalosti WHERE udalost = 'zapsan' AND cas >= ? AND id <= ?").bind(dnes, zapis.id).first();
+      if (poradi === PRIHLASEK_DENNE) await posta.posli(posta.spravce, 'Hlídač výzev: další přihlášky do zítřka nepřijímám', PLNO);
+    } catch (e) { selhal(e); }
+  };
+  if (ctx) ctx.waitUntil(maily()); else await maily();
   return null;
 }
 
@@ -109,18 +141,27 @@ const ODKAZ_NEPLATI = '<!doctype html><html lang="cs"><meta charset="utf-8"><met
   + '<title>Odkaz neplatí</title><body><h1>Odkaz neplatí</h1>'
   + '<p>Platnost odkazu vypršela nebo je poškozený. Přihlaste se prosím znovu na <a href="/hlidac-vyzev">mantait.cz/hlidac-vyzev</a>.</p></body></html>';
 
-const odkazNeplati = () => new Response(ODKAZ_NEPLATI, { status: 403, headers: {
+const HLAVICKY = {
   'Content-Type': 'text/html; charset=utf-8', 'Cache-Control': 'private, no-store',
   'X-Robots-Tag': 'noindex', 'Referrer-Policy': 'no-referrer',
-} });
+};
+const odkazNeplati = () => new Response(ODKAZ_NEPLATI, { status: 403, headers: HLAVICKY });
+
+// Tlacitko misto zapisu pri nacteni: ochrana posty odkazy otevira sama a potvrdila by za cloveka.
+const POTVRZENI = '<!doctype html><html lang="cs"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">'
+  + '<meta name="robots" content="noindex"><title>Potvrďte přihlášení - Manta IT</title><link rel="stylesheet" href="/pisma.css"><link rel="stylesheet" href="/style.css"></head>'
+  + '<body><main style="max-width:640px;margin:80px auto;padding:0 24px"><h1>Potvrďte přihlášení</h1>'
+  + '<p>Pošleme e-mail, jakmile vyjde nová dotační výzva pro váš obor a území.</p>'
+  + '<form method="post"><button class="btn">Potvrdit přihlášení</button></form></main></body></html>';
 
 export async function potvrd(request, env) {
-  if (request.method !== 'GET' && request.method !== 'HEAD') return new Response('Method not allowed', { status: 405 });
+  if (!['GET', 'HEAD', 'POST'].includes(request.method)) return new Response('Method not allowed', { status: 405 });
   const klic = env.MANTA_SOUHLAS_KLIC;
   if (!env.DB || !klic) return new Response('Service unavailable', { status: 503 });
   const t = new URL(request.url).searchParams.get('t');
   const r = await overSouhlasToken(t, 'potvrdit', klic, Date.now());
   if (!r) return odkazNeplati();
+  if (request.method !== 'POST') return new Response(POTVRZENI, { headers: HLAVICKY });
   await zapisUdalost(env.DB, { adresa: r.adresa, udalost: 'potvrzen', zdroj: 'odkaz', cas: casIso(Date.now()) });
   console.log(JSON.stringify({ event: 'hlidac.potvrzen', zdroj: 'odkaz' }));
   return Response.redirect(new URL('/hlidac-vyzev/potvrzeno', request.url), 303);
